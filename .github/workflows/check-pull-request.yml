@@ -24,4 +24,6 @@ jobs:
         with:
           node-version-file: .nvmrc
           cache: npm
+      - name: Test PR review status updater
+        run: node --test scripts/update-pr-review-status.test.js
       - run: npm ci
